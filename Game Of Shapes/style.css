@@ -1,0 +1,59 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+html, body{
+    height: 100%;
+    width: 100%;
+}
+
+#main{ /* div id's # ke saath likhte h */
+    height: 100%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+h2{
+    font-weight: normal;
+}
+
+.shape{ /* div ki class . se likhte h */
+    margin-top: 10px;
+    margin-left: 10px;
+    height: 200px;
+    width: 200px;
+    border: 1.5px solid black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#square:hover{
+    background-color:aqua;
+}
+
+#circle{
+    border-radius: 50%;
+}
+
+#circle:hover{
+    background-color:burlywood;
+}
+
+#diamond{
+    rotate: 45deg;
+    margin-top: 50px;
+}
+
+#diamond:hover{
+    background-color: hotpink;
+}
+
+#diamond h2{
+    rotate: -45deg;
+}
