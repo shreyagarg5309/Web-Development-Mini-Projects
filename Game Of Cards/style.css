@@ -1,0 +1,64 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+html,body{
+    height: 100%;
+    width: 100%;
+    background-color: teal;
+}
+
+#main{
+    height: 100%;
+    width: 100%;
+}
+
+.card{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%); /* isse yeh shape ke centre mei lega */
+    height: 400px;
+    width: 320px;
+    border: 1.5px solid salmon;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+
+#card1{
+    transform: translate(-50%, -50%);
+    z-index: 4;
+}
+
+#card2{
+    z-index: 3;
+    transform: translate(-50%, -50%) rotate(-10deg);
+}
+#card2:hover{
+    z-index: 10;
+}
+
+#card3{
+    z-index: 2;
+    transform: translate(-50%, -50%) rotate(-20deg);
+}
+#card3:hover{
+    z-index: 10;
+}
+
+#card4{
+    z-index: 1;
+    transform: translate(-50%, -50%) rotate(-30deg);
+}
+#card4:hover{
+    z-index: 10;
+}
+
+img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover; /* crop ho jayegi according to fit */
+}
